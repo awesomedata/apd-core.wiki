@@ -1,6 +1,6 @@
 It is simple to contribute to APD:
 
-1. [Fork](https://github.com/awesomedata/apd2) `APD2` to your own namespace.
+1. [Fork](https://github.com/awesomedata/apd-core) `APD2` to your own namespace.
 
 2. Edit new data entry with template `PULL_REQUEST_TEMPLATE.yml`.
 
